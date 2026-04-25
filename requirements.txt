@@ -1,7 +1,9 @@
-streamlit
+streamlit==1.44.1
 pandas
 plotly
+gspread
+google-auth
 numpy
 openpyxl
-google-genai
+google-generativeai
 requests
